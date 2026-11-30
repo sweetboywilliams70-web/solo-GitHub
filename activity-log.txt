@@ -1,0 +1,3 @@
+I created a GitHub repository,added a project files,and practised branching and merging.
+I simulated a second cpntributor and created a merge conflict.
+I resolved the conflict manually and pushed the final changes to GitHub
